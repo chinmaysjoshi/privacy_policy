@@ -29,6 +29,7 @@ To provide society management functionality, the app processes:
 To enable society collaboration and accounting, the app manages:
 - **Utility Meter Logs:** Electricity (`kWh`) and Water (`m³`) meter reading values, dates, timestamps, and notes.
 - **Financial Ledgers:** Petty cash transactions (credit/debit entries) and society expense logs.
+- **Expense Bill Photos:** When a Society Manager adds an expense (if the society has enabled this), a photo of the bill or receipt is required. The photo, the expense details, and who added, verified, edited, or asked to delete the expense are stored with the society's records. Bill photos can be viewed only by the Committee/Administrators and the person who added the expense; managers see only the expenses they added.
 - **Community Notices & Polls:** Notices, resident acknowledgement logs, and voting entries on society polls.
 - **Tasks & Complaints:** Delegated task status logs and maintenance complaint records.
 
@@ -68,6 +69,7 @@ We **do not** sell, rent, monetize, or trade any personal or society data with t
 
 ## 5. Data Retention & Deletion
 
+- **Society Records & Bill Photos:** Expense entries and their bill photos are kept as part of the society's financial records for as long as the society uses GrihaSabha, unless an Administrator deletes the expense. Changes are recorded in the society audit log.
 - **Local Data Storage:** App settings and local data are stored securely in Android's private app storage (Room Database / Encrypted DataStore).
 - **Diagnostics:** Diagnostic events, per-Support ID daily usage counts, and Support ID last-seen records are automatically deleted after 14 days. Aggregate database usage counts contain no identifiers and may be kept longer for capacity planning.
 - **Account & Data Deletion:** Users or Society Administrators can request account or society data removal by contacting society administration or emailing support at `chinmaysjoshi@gmail.com`.
@@ -80,6 +82,7 @@ GrihaSabha requests minimal required permissions:
 - `INTERNET` / `ACCESS_NETWORK_STATE`: Required to sync society data with the backend server.
 - `POST_NOTIFICATIONS`: (Android 13+) Required to deliver local notifications for society notices, reminders, task updates, and visitor gate alerts.
 - `VIBRATE` / `WAKE_LOCK`: Used to get a resident's attention for a time-sensitive visitor alert at the gate.
+- **Camera / Photo Picker:** Used only when you choose to photograph or attach a bill for an expense. Only the photo you take or pick is uploaded; the app does not access the rest of your gallery.
 - `RECORD_AUDIO` / `MODIFY_AUDIO_SETTINGS`: Used only during a gate intercom call you place or answer, to carry live audio between the resident and the gate. Calls are not recorded or stored.
 
 ---
