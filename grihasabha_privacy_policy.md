@@ -1,7 +1,7 @@
 # Privacy Policy for GrihaSabha (गृहसभा)
 
 **Effective Date:** August 2026  
-**Last Updated:** September 29, 2026  
+**Last Updated:** December 22, 2026  
 
 ---
 
@@ -9,7 +9,7 @@
 
 GrihaSabha (गृहसभा) ("we", "our", or "app") is a Housing Society & Gated Community Management application developed for residents, committee members, and society managers.
 
-We respect your privacy and are committed to protecting user data. This Privacy Policy explains what information GrihaSabha processes, how it is used, and how your data is secured.
+This policy covers the GrihaSabha Android app and the GrihaSabha web app (PWA). We respect your privacy and are committed to protecting user data. This Privacy Policy explains what information GrihaSabha processes, how it is used, and how your data is secured.
 
 ---
 
@@ -32,6 +32,15 @@ To enable society collaboration and accounting, the app manages:
 - **Community Notices & Polls:** Notices, resident acknowledgement logs, and voting entries on society polls.
 - **Tasks & Complaints:** Delegated task status logs and maintenance complaint records.
 
+### C. Diagnostics & Usage Telemetry
+To find and fix problems before they affect residents, the Android app and the web app send limited, anonymous diagnostics to our own server:
+- **Support ID:** A random identifier created when the app is first installed (or the web app is first opened in a browser). It is not derived from your account, phone number, email, or device hardware. It is shown on the sign-in screen so you can share it with support if you want help with a problem. Clearing app data or browser storage creates a new one.
+- **App events:** Fixed event codes such as app start, a periodic heartbeat, failed syncs or network calls, push notification or intercom failures, and use of key features. Our server stores only the event code, the Support ID, a random session ID, the app version, the platform (Android or web), and a timestamp. Any other fields are filtered on the device and discarded by the server.
+- **App version on requests:** Requests to our server include the app version and the Support ID. The server keeps only the Support ID, its latest app version, and when it was last seen, to know which versions are still in use.
+- **Database usage counts:** Counts of database reads, writes, and live listeners, grouped by app feature area (for example, gate visitors or intercom), platform, and app version. These counts are totals and contain no document contents.
+
+Diagnostics **never** include names, phone numbers, email addresses, passwords, login codes (OTPs), access tokens, visitor details, flat numbers, or the contents of society records. Diagnostics are not linked to your account and are not stored with your IP address. They are stored on our own server (not shared with analytics or advertising providers) and are used only for reliability, troubleshooting, and keeping the service cost-efficient.
+
 ---
 
 ## 3. How Information Is Used
@@ -41,6 +50,7 @@ Data processed by GrihaSabha is strictly used for the core functionality of hous
 - Displaying utility consumption metrics and running financial balances.
 - Transmitting society notices, poll results, and task updates.
 - Maintaining transparency via society audit logs.
+- Detecting crashes, failed syncs, and unusual database usage through the anonymous diagnostics described in Section 2C.
 
 We **do not** sell, rent, monetize, or trade any personal or society data with third parties or advertising networks.
 
@@ -59,6 +69,7 @@ We **do not** sell, rent, monetize, or trade any personal or society data with t
 ## 5. Data Retention & Deletion
 
 - **Local Data Storage:** App settings and local data are stored securely in Android's private app storage (Room Database / Encrypted DataStore).
+- **Diagnostics:** Diagnostic events and Support ID last-seen records are automatically deleted after 14 days. Aggregate database usage counts contain no identifiers and may be kept longer for capacity planning.
 - **Account & Data Deletion:** Users or Society Administrators can request account or society data removal by contacting society administration or emailing support at `chinmaysjoshi@gmail.com`.
 
 ---
@@ -69,6 +80,7 @@ GrihaSabha requests minimal required permissions:
 - `INTERNET` / `ACCESS_NETWORK_STATE`: Required to sync society data with the backend server.
 - `POST_NOTIFICATIONS`: (Android 13+) Required to deliver local notifications for society notices, reminders, task updates, and visitor gate alerts.
 - `VIBRATE` / `WAKE_LOCK`: Used to get a resident's attention for a time-sensitive visitor alert at the gate.
+- `RECORD_AUDIO` / `MODIFY_AUDIO_SETTINGS`: Used only during a gate intercom call you place or answer, to carry live audio between the resident and the gate. Calls are not recorded or stored.
 
 ---
 
