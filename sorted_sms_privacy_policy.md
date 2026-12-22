@@ -1,7 +1,7 @@
 # Privacy Policy for Sorted SMS
 
 **Effective Date:** December 2026  
-**Last Updated:** December 19, 2026  
+**Last Updated:** December 22, 2026  
 
 ---
 
@@ -41,6 +41,7 @@ If you also install the companion **Labh Mantra** app signed with the same devel
 - Computing local monthly spend/income summaries and flagging suspicious/phishing links on-device.
 - Backing up and restoring your **encrypted** data in your own private Google Drive AppData folder when you explicitly trigger a backup or restore.
 - Exporting local CSV files only to a destination you choose via Android's Storage Access Framework.
+- **Optional Non-PII Diagnostic Logs:** If you tap **"Export / Share Debug Logs (Non-PII)"** in Settings, the app generates a sanitized diagnostic log (app version, device model/Android OS, and error/lifecycle codes with numbers, emails, and URLs stripped) and opens Android's Sharesheet so you can choose whether and where to share it. Nothing is uploaded automatically.
 
 We **do not** sell, rent, monetize, share, or transmit your SMS messages or personal data to any third party or advertising network.
 
