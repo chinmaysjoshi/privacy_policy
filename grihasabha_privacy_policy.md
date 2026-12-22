@@ -33,13 +33,13 @@ To enable society collaboration and accounting, the app manages:
 - **Tasks & Complaints:** Delegated task status logs and maintenance complaint records.
 
 ### C. Diagnostics & Usage Telemetry
-To find and fix problems before they affect residents, the Android app and the web app send limited, anonymous diagnostics to our own server:
+To find and fix problems before they affect residents, the Android app and the web app send limited, pseudonymous diagnostics to our own server. They do not contain your name or contact details, but they are tied to a random Support ID, so events from the same install can be linked together over time (for example, to see the history of a problem you report):
 - **Support ID:** A random identifier created when the app is first installed (or the web app is first opened in a browser). It is not derived from your account, phone number, email, or device hardware. It is shown on the sign-in screen so you can share it with support if you want help with a problem. Clearing app data or browser storage creates a new one.
 - **App events:** Fixed event codes such as app start, a periodic heartbeat, failed syncs or network calls, push notification or intercom failures, and use of key features. Our server stores only the event code, the Support ID, a random session ID, the app version, the platform (Android or web), and a timestamp. Any other fields are filtered on the device and discarded by the server.
 - **App version on requests:** Requests to our server include the app version and the Support ID. The server keeps only the Support ID, its latest app version, and when it was last seen, to know which versions are still in use.
 - **Database usage counts:** Counts of database reads, writes, and live listeners, grouped by app feature area (for example, gate visitors or intercom), platform, and app version. These counts are totals and contain no document contents.
 
-Diagnostics **never** include names, phone numbers, email addresses, passwords, login codes (OTPs), access tokens, visitor details, flat numbers, or the contents of society records. Diagnostics are not linked to your account and are not stored with your IP address. They are stored on our own server (not shared with analytics or advertising providers) and are used only for reliability, troubleshooting, and keeping the service cost-efficient.
+Diagnostics **never** include names, phone numbers, email addresses, passwords, login codes (OTPs), access tokens, visitor details, flat numbers, or the contents of society records. Your app's requests to our server include both your sign-in and the Support ID, but the server does not record which account or society a Support ID belongs to, and diagnostics are not stored with your IP address. Only our platform administrators can look up an install's diagnostic history (for up to 14 days), using a Support ID you share with support; clearing app data or browser storage starts a new, unlinked Support ID. They are stored on our own server (not shared with analytics or advertising providers) and are used only for reliability, troubleshooting, and keeping the service cost-efficient.
 
 ---
 
@@ -50,7 +50,7 @@ Data processed by GrihaSabha is strictly used for the core functionality of hous
 - Displaying utility consumption metrics and running financial balances.
 - Transmitting society notices, poll results, and task updates.
 - Maintaining transparency via society audit logs.
-- Detecting crashes, failed syncs, and unusual database usage through the anonymous diagnostics described in Section 2C.
+- Detecting crashes, failed syncs, and unusual database usage through the pseudonymous diagnostics described in Section 2C.
 
 We **do not** sell, rent, monetize, or trade any personal or society data with third parties or advertising networks.
 
