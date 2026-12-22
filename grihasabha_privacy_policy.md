@@ -1,7 +1,7 @@
 # Privacy Policy for GrihaSabha (गृहसभा)
 
 **Effective Date:** August 2026  
-**Last Updated:** December 23, 2026  
+**Last Updated:** December 24, 2026  
 
 ---
 
@@ -48,6 +48,7 @@ Committee members, Society Managers, and Administrators can use the Society Assi
 - **Question interpretation:** If our server cannot recognise a question by itself, it sends only the question to an AI service (see Section 4) to work out what is being asked. Before it is sent, names of society members, email addresses, phone numbers, and identity or bank numbers are replaced with placeholders; flat numbers and dates are kept. The AI service never receives the society's records; the answer is calculated on our server.
 - **Document questions and uploads:** Questions about uploaded documents (for example bye-laws, agreements, or notes) use relevant excerpts from those documents. Phone, PAN, Aadhaar, and bank account numbers are masked first, but other text, including names, may be included. Documents uploaded to the vault are also read by the AI service to extract their text.
 - **Changes need a person to confirm:** The assistant can propose a change of a flat's owner or contact number, for example after a sale. Nothing changes until an Administrator or Committee Member reviews and confirms the proposal. The confirmed change, and who made it, is recorded in the society audit log.
+- **Notes and records saved through the assistant:** Committee members, Society Managers, and Administrators can ask the assistant to record things such as a flat's requests and follow-ups (for example a permission request or documents asked for), activities (for example a document copy shared with someone), AMC payments, and society expenses. The assistant shows a preview first, and nothing is saved until the person confirms it. Saved notes keep the text as typed, which may include names, together with the date and the name of the person who saved them. They are stored with the society's records on our server, are not synced to residents' devices, and are visible only to Committee members, Society Managers, and Administrators of that society (expense entries follow the usual expense permissions). If our server cannot tell what kind of note it is, the note is sent to the AI service with names, contacts, and identity numbers masked, only to suggest a short title and type.
 
 ---
 
@@ -70,7 +71,7 @@ We **do not** sell, rent, monetize, or trade any personal or society data with t
 - **Google Play Services:** Used for app distribution, updates, and standard Play Store diagnostics.
 - **Google Sign-In / Firebase Authentication:** Used as an optional login method. Google shares your email address and basic profile info with the app upon your consent; this is verified against Google's own servers and never stored by any third party other than Google and our backend.
 - **Firebase Cloud Messaging (FCM):** Used to deliver push notifications (visitor alerts, meter reminders, society notices) to your device via Google's infrastructure.
-- **AI Services (OpenRouter and Google Gemini):** Used only for the Society Assistant (Section 2D): to work out what a question is asking (with names, contacts, and identity numbers masked), to answer questions about uploaded documents, and to read the text of uploaded documents. These services are not given the society's account, payment, or expense records, and they are not used for advertising.
+- **AI Services (OpenRouter and Google Gemini):** Used only for the Society Assistant (Section 2D): to work out what a question is asking or what kind of note is being saved (with names, contacts, and identity numbers masked), to answer questions about uploaded documents, and to read the text of uploaded documents. These services are not given the society's account, payment, or expense records, and they are not used for advertising.
 - **HTTPS Encryption:** All network traffic between GrihaSabha and the society backend server is encrypted using Transport Layer Security (TLS/HTTPS).
 - **No Third-Party Advertising:** GrihaSabha does **not** include any third-party ads (AdMob, Facebook Ads, etc.) or user-tracking ad trackers.
 
