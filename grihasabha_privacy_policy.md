@@ -1,7 +1,7 @@
 # Privacy Policy for GrihaSabha (गृहसभा)
 
 **Effective Date:** August 2026  
-**Last Updated:** December 22, 2026  
+**Last Updated:** December 23, 2026  
 
 ---
 
@@ -42,6 +42,13 @@ To find and fix problems before they affect residents, the Android app and the w
 
 Diagnostics **never** include names, phone numbers, email addresses, passwords, login codes (OTPs), access tokens, visitor details, flat numbers, or the contents of society records. Your app's requests to our server include both your sign-in and the Support ID, but the server does not record which account or society a Support ID belongs to, and diagnostics are not stored with your IP address. Only our platform administrators can look up an install's diagnostic history (for up to 14 days), using a Support ID you share with support; clearing app data or browser storage starts a new, unlinked Support ID. Diagnostics are stored on our own server (not shared with analytics or advertising providers) and are used only for reliability, troubleshooting, and keeping the service cost-efficient. Our server also sends automated alerts to platform administrators (for example, when many installs are still on an old app version or database usage in one feature area suddenly rises); these alerts contain only version numbers, feature areas, counts, and at most a shortened Support ID.
 
+### D. Society Assistant (AI)
+Committee members, Society Managers, and Administrators can use the Society Assistant in the web app and the Android app to ask questions about their society and its documents:
+- **Answers from society records:** Questions about dues, payments, expenses, accounts, complaints, AMCs, and similar records are answered by our own server directly from the society's records. Each answer includes only what the person asking can already see in the app; for example, a Society Manager sees only the expenses they added. Common questions are recognised by our server without using any AI service.
+- **Question interpretation:** If our server cannot recognise a question by itself, it sends only the question to an AI service (see Section 4) to work out what is being asked. Before it is sent, names of society members, email addresses, phone numbers, and identity or bank numbers are replaced with placeholders; flat numbers and dates are kept. The AI service never receives the society's records; the answer is calculated on our server.
+- **Document questions and uploads:** Questions about uploaded documents (for example bye-laws, agreements, or notes) use relevant excerpts from those documents. Phone, PAN, Aadhaar, and bank account numbers are masked first, but other text, including names, may be included. Documents uploaded to the vault are also read by the AI service to extract their text.
+- **Changes need a person to confirm:** The assistant can propose a change of a flat's owner or contact number, for example after a sale. Nothing changes until an Administrator or Committee Member reviews and confirms the proposal. The confirmed change, and who made it, is recorded in the society audit log.
+
 ---
 
 ## 3. How Information Is Used
@@ -51,6 +58,7 @@ Data processed by GrihaSabha is strictly used for the core functionality of hous
 - Displaying utility consumption metrics and running financial balances.
 - Transmitting society notices, poll results, and task updates.
 - Maintaining transparency via society audit logs.
+- Answering Society Assistant questions as described in Section 2D.
 - Detecting crashes, failed syncs, and unusual database usage through the pseudonymous diagnostics described in Section 2C.
 
 We **do not** sell, rent, monetize, or trade any personal or society data with third parties or advertising networks.
@@ -62,6 +70,7 @@ We **do not** sell, rent, monetize, or trade any personal or society data with t
 - **Google Play Services:** Used for app distribution, updates, and standard Play Store diagnostics.
 - **Google Sign-In / Firebase Authentication:** Used as an optional login method. Google shares your email address and basic profile info with the app upon your consent; this is verified against Google's own servers and never stored by any third party other than Google and our backend.
 - **Firebase Cloud Messaging (FCM):** Used to deliver push notifications (visitor alerts, meter reminders, society notices) to your device via Google's infrastructure.
+- **AI Services (OpenRouter and Google Gemini):** Used only for the Society Assistant (Section 2D): to work out what a question is asking (with names, contacts, and identity numbers masked), to answer questions about uploaded documents, and to read the text of uploaded documents. These services are not given the society's account, payment, or expense records, and they are not used for advertising.
 - **HTTPS Encryption:** All network traffic between GrihaSabha and the society backend server is encrypted using Transport Layer Security (TLS/HTTPS).
 - **No Third-Party Advertising:** GrihaSabha does **not** include any third-party ads (AdMob, Facebook Ads, etc.) or user-tracking ad trackers.
 
